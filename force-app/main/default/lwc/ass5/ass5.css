@@ -1,0 +1,46 @@
+.coin-card {
+background: #fff;
+border: 1px solid #d8dde6;
+border-radius: 8px;
+text-align: center;
+padding: 12px;
+}
+
+.coin-img {
+width: 40px;
+margin-bottom: 5px;
+}
+
+.coin-name {
+font-weight: 600;
+}
+
+.coin-symbol {
+color: gray;
+font-size: 12px;
+}
+
+.coin-price {
+font-size: 18px;
+font-weight: bold;
+}
+
+.green {
+color: green;
+}
+
+.red {
+color: red;
+}
+
+.chart-box {
+background: #fff;
+border: 1px solid #d8dde6;
+border-radius: 8px;
+padding: 10px;
+}
+
+.chart-title {
+font-weight: 600;
+margin-bottom: 10px;
+}

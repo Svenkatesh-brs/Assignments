@@ -1,0 +1,84 @@
+<template>
+
+    <lightning-card title="Assignment3">
+
+        <div class="slds-p-around_medium">
+
+            <div class="slds-grid slds-wrap slds-gutters">
+
+                <!-- Total Cases -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card1">
+                        <h1 class="slds-text-heading_small">Total Cases</h1>
+                        <h2 class="slds-text-heading_medium">{totalCases}</h2>
+                    </div>
+                </div>
+
+                <!-- Open Cases -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card2">
+                        <h1 class="slds-text-heading_small">Open Cases</h1>
+                        <h2 class="slds-text-heading_medium">{openCases}</h2>
+                    </div>
+                </div>
+
+                <!-- Closed Cases -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card3">
+                        <h1 class="slds-text-heading_small">Closed Cases</h1>
+                        <h2 class="slds-text-heading_medium">{closedCases}</h2>
+                    </div>
+                </div>
+
+                <!-- High Priority -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card4">
+                        <h1 class="slds-text-heading_small">High Priority Cases</h1>
+                        <h2 class="slds-text-heading_medium">{highPriorityCases}</h2>
+                    </div>
+                </div>
+
+                <!-- Medium Priority -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card5">
+                        <h1 class="slds-text-heading_small">Medium Priority Cases</h1>
+                        <h2 class="slds-text-heading_medium">{mediumPriorityCases}</h2>
+                    </div>
+                </div>
+
+                <!-- Low Priority -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card6">
+                        <h1 class="slds-text-heading_small">Low Priority Cases</h1>
+                        <h2 class="slds-text-heading_medium">{lowPriorityCases}</h2>
+                    </div>
+                </div>
+
+                <!-- This Month -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card card7">
+                        <h1 class="slds-text-heading_small">Cases This Month</h1>
+                        <h2 class="slds-text-heading_medium">{casesThisMonth}</h2>
+                    </div>
+                </div>
+
+                <!-- Cases by Origin -->
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3">
+                    <div class="card8">
+                        <h1 class="slds-text-heading_small">Cases by Origin</h1>
+                        <lightning-datatable
+                            key-field="Origin"
+                            data={casesByOriginData}
+                            columns={casesByOriginColumns}
+                            hide-checkbox-column
+                        ></lightning-datatable>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

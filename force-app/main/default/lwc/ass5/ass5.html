@@ -1,0 +1,56 @@
+<template>
+    <lightning-card title="Crypto Dashboard">
+
+    <!-- Spinner -->
+    <template if:true={isLoading}>
+        <lightning-spinner alternative-text="Loading"></lightning-spinner>
+    </template>
+
+    <!-- Coins -->
+    <div class="slds-grid slds-wrap slds-p-around_medium">
+        <template for:each={coins} for:item="coin">
+            <div key={coin.name} class="slds-col slds-size_1-of-5 slds-p-horizontal_small">
+
+                <div class="coin-card">
+
+                    <p class="coin-name">{coin.name}</p>
+                    <p class="coin-symbol">({coin.symbol})</p>
+
+                    <p class="coin-price">${coin.price}</p>
+
+                    <p class={coin.changeClass}>
+                        {coin.change24h}% (24h)
+                    </p>
+                </div>
+
+            </div>
+        </template>
+    </div>
+
+    <!-- Charts -->
+    <div class="slds-grid slds-wrap slds-p-around_medium slds-gutters">
+
+        <div class="slds-col slds-size_1-of-2">
+            <div class="chart-box">
+                <p class="chart-title">Bitcoin vs Ethereum - Last 7 Days</p>
+                <canvas class="lineChart"></canvas>
+            </div>
+        </div>
+
+        <div class="slds-col slds-size_1-of-2">
+            <div class="chart-box">
+                <p class="chart-title">Market Cap - Top 5 Coins</p>
+                <canvas class="barChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Refresh -->
+    <div class="slds-align_absolute-center slds-p-bottom_medium">
+        <lightning-button label="Refresh Data" onclick={loadData}></lightning-button>
+    </div>
+
+</lightning-card>
+
+</template>

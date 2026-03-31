@@ -1,0 +1,42 @@
+<template>
+
+    <!-- Toggle Switch -->
+    <div class="slds-p-around_medium">
+        <lightning-input 
+            type="toggle"
+            label="Allow Multiple Open Items"
+            onchange={handleModeChange}>
+        </lightning-input>
+    </div>
+
+    <!-- FAQ List -->
+    <template for:each={faqs} for:item="faq">
+        <div key={faq.id} class="slds-box slds-m-around_small">
+
+            <!-- Question Row -->
+            <div 
+                class="slds-grid slds-grid_align-spread slds-p-around_small slds-theme_shade faq-header"
+                data-id={faq.id}
+                onclick={handleToggle}>
+
+                <span>{faq.question}</span>
+
+                <!-- + / - -->
+                <span>
+                    <template if:true={faq.isOpen}>−</template>
+                    <template if:false={faq.isOpen}>+</template>
+                </span>
+
+            </div>
+
+            <!-- Answer -->
+            <template if:true={faq.isOpen}>
+                <div class="slds-p-around_small">
+                    {faq.answer}
+                </div>
+            </template>
+
+        </div>
+    </template>
+
+</template>

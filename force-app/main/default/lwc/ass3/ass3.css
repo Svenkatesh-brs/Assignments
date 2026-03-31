@@ -1,0 +1,46 @@
+.card{
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 16px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card1{
+    background-color: rgb(83, 37, 190);
+}
+
+.card2{
+    background-color: teal;
+}
+
+.card3{
+    background-color: green;
+}   
+
+.card4{
+    background-color: rgba(255, 0, 0, 0.63);
+}
+
+.card5{
+    background-color: rgba(233, 218, 7, 0.795);
+}
+
+.card6{
+    background-color: rgb(49, 180, 180);
+}
+
+.card7{
+    background-color: indigo;
+    
+}
+
+.card8{
+    background-color: lightgrey;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 16px;
+    color: black;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

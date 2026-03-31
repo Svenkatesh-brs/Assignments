@@ -1,0 +1,28 @@
+<template>
+
+    <!-- Toggle -->
+    <div class="slds-p-around_medium slds-right-align">
+        <lightning-input 
+            label="Allow Multiple Sections"
+            type="toggle"
+            onchange={handleToggle}>
+        </lightning-input>
+    </div>
+
+    <!-- Accordion -->
+    <lightning-accordion allow-multiple-sections-open={allowMultiple}>
+
+        <template for:each={questions} for:item="question">
+            <lightning-accordion-section 
+                key={question.id}
+                name={question.id}
+                label={question.question}>
+
+                <p>{question.answer}</p>
+
+            </lightning-accordion-section>
+        </template>
+
+    </lightning-accordion>
+
+</template>

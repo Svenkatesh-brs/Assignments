@@ -1,0 +1,62 @@
+<template>
+    <lightning-card title="Job Application Form" icon-name="standard:contact">
+        <div class="slds-p-around_medium">
+        <form class="slds-form slds-form_stacked">
+        <lightning-input 
+            type="text" 
+            label="Full Name" 
+            minlength="3"
+            message-when-too-short="Name must contain at least 3 characters" 
+            required>
+        </lightning-input>
+
+        <lightning-input 
+            type="email" 
+            label="Email" 
+            required>
+        </lightning-input>
+    
+        <lightning-input 
+            type="tel" 
+            data-id="phone"
+            maxlength="10"
+            minlength="10"
+            message-when-too-short="Phone number cannot be less than 10 digits"
+            message-when-too-long="Phone number cannot exceed 10 digits"
+            label="Phone Number"
+            required>
+        </lightning-input>
+        
+        <lightning-input 
+            type="number" 
+            min="0"
+            max="50"
+            message-when-range-underflow="Experience cannot be negative"
+            message-when-range-overflow="Experience cannot exceed 50 years"
+            label="Years of Experience"
+            required>
+        </lightning-input>
+        
+        <lightning-input 
+            type="url" 
+            label="LinkedIn Profile"
+            pattern="https?://.*">
+        </lightning-input>
+        
+        <lightning-textarea 
+            label="Cover Letter"
+            maxlength="500"
+            minlength="100"
+            message-when-too-short="Cover letter must be at least 100 characters"
+            message-when-too-long="Cover letter cannot exceed 500 characters"
+            required>
+        </lightning-textarea>
+        
+        <lightning-button variant="brand" 
+            label="Submit"
+            onclick={handleSubmit}>
+        </lightning-button>
+    </form>
+        </div>
+    </lightning-card>
+</template>

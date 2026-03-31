@@ -1,0 +1,63 @@
+<template>
+    <lightning-card>
+
+        <!-- Card Title with Lock Icon -->
+        <div slot="title" class="slds-grid slds-align-items-center">
+            <lightning-icon
+                icon-name="utility:lock"
+                size="small"
+                class="slds-m-right_small">
+            </lightning-icon>
+
+            <h2 class="slds-text-heading_medium">Password Field</h2>
+        </div>
+
+        <div class="slds-p-horizontal_medium">
+
+            <div class="slds-grid slds-align_absolute-center slds-gutters">
+
+                <!-- Password Input -->
+                <div class="slds-col slds-grow">
+                    <div class="slds-input-has-icon slds-input-has-icon_right">
+
+                        <lightning-input
+                            type={passwordType}
+                            value={password}
+                            onchange={handleChange}
+                            label="Enter Password">
+                        </lightning-input>
+
+                        <!-- Show / Hide Icon -->
+                        <lightning-icon
+                            icon-name={eyeIcon}
+                            size="x-small"
+                            class="slds-input__icon slds-input__icon_right icon-click"
+                            onclick={togglePassword}>
+                        </lightning-icon>
+
+                    </div>
+                </div>
+
+                <!-- Copy Icon -->
+                <div class="slds-col">
+                    <lightning-icon
+                        icon-name="utility:copy"
+                        size="x-small"
+                        class="icon-click"
+                        onclick={copyPassword}>
+                    </lightning-icon>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Copy Success Message -->
+        <template if:true={showMessage}>
+            <p class="slds-text-color_success slds-p-left_medium">
+                Copied!
+            </p>
+        </template>
+
+    </lightning-card>
+</template>
